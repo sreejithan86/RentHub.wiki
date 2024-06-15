@@ -1,7 +1,7 @@
 # RentHub
 ## This is a microservices application
 
-* ###Database code for Sign Up Api
+* ### Database code for Sign Up Api
 `create schema Renthub;
 create table Renthub.user (
 user_id int auto_increment NOT NULL primary key,
